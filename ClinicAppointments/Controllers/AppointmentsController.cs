@@ -68,7 +68,6 @@ return View(appointment);
 
         }
 
-        //geet
         public async Task<IActionResult> Edit(int id)
         {
 
