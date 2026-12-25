@@ -1,13 +1,13 @@
 ﻿@model Mvc_Hosptail.Models.Appointment
 
 @{
-    ViewData["Title"] = "Details";
+    ViewData["Title"] = "Appointment details";
 }
 
-<h1>Details</h1>
+<h1>Appointment details</h1>
 
 <div>
-    <h4>Appointment</h4>
+    
     <hr />
     <dl class="row">
         <dt class = "col-sm-2">
@@ -38,5 +38,5 @@
 </div>
 <div>
     <a asp-action="Edit" asp-route-id="@Model?.AppointmentId">Edit</a> |
-    <a asp-action="Index">Back to List</a>
+    <a asp-action="Index">&larr; Back to list</a>
 </div>
